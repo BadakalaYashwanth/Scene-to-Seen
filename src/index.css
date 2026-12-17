@@ -1,11 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Now applying the font to entire webpage */
 * {
-    font-family: 'Manrope', sans-serif;
+    font-family: 'Hanken Grotesk', sans-serif;
     font-weight: 500;
 }
 
@@ -16,6 +16,7 @@
 }
 
 html, body {
+    font-family: 'Hanken Grotesk', sans-serif;
     scroll-behavior: smooth;
     overflow-x: hidden;
 }
