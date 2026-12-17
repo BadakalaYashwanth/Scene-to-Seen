@@ -7,15 +7,54 @@
 * {
     font-family: 'Manrope', sans-serif;
     font-weight: 500;
-    cursor: none;
 }
 
-html {
+@media (hover: hover) and (pointer: fine) {
+    * {
+        cursor: none;
+    }
+}
+
+html, body {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+html, body, #root {
+    background: linear-gradient(120deg, #D10306 0%, #E58A78 100%);
+    background-attachment: fixed;
+    color: #FCEBD3;
+}
+
+@utility bg-brand-gradient {
+    background: linear-gradient(120deg, #D10306 0%, #E58A78 100%);
+}
+
+::placeholder {
+    color: #FCEBD3;
+    opacity: 1;
 }
 
 @theme {
     --color-primary: #5044E5;
+}
+
+.btn-brand-gradient {
+    background: linear-gradient(120deg, #D10306 0%, #E58A78 100%);
+    color: #FCEBD3;
+    border: 2px solid #FCEBD3;
+    transition: filter 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn-brand-gradient:hover,
+.btn-brand-gradient:focus,
+.btn-brand-gradient:active {
+    border-color: #FCEBD3;
+}
+
+.btn-brand-gradient:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 8px 20px rgba(209, 3, 6, 0.25);
 }
 
 /* Autofill styling fix */

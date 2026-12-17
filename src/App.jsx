@@ -2,10 +2,7 @@ import React, { useState, useEffect, useRef, useEffectEvent } from 'react'
 import { Toaster } from 'react-hot-toast'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero'
-import TrustedBy from './components/TrustedBy.jsx'
 import Service from './components/Service.jsx'
-import OurWork from './components/ourwork.jsx'
-import Team from './components/team.jsx'
 import ContactUs from './components/contactus.jsx'
 import Footer from './components/footer.jsx'
 import { useFormState } from 'react-dom'
@@ -59,21 +56,18 @@ const App = () => {
     }, [theme])
 
     return (
-        <div className='min-h-screen bg-white dark:bg-black transition-colors duration-300'>
+        <div className='min-h-screen bg-transparent transition-colors duration-300'>
             <Toaster />
             <Navbar theme={theme} setTheme={setTheme} />
             <Hero />
-            <TrustedBy />
             <Service />
-            <OurWork />
-            <Team />
             <ContactUs />
             <Footer />
 
             {/* Custom Cursor Ring */}
             <div
                 ref={outlineRef}
-                className='fixed top-0 left-0 h-10 w-10 rounded-full border border-primary pointer-events-none z-9999' style={{
+                className='hidden md:block fixed top-0 left-0 h-10 w-10 rounded-full border border-[#FCEBD3] pointer-events-none z-9999' style={{
                     transition:
                         'transform 0.1s ease-out'
                 }}
@@ -82,7 +76,7 @@ const App = () => {
             {/* Custom Cursor Dot */}
             <div
                 ref={dotRef}
-                className='fixed top-0 left-0 h-3 w-3 rounded-full bg-primary pointer-events-none z-9999'
+                className='hidden md:block fixed top-0 left-0 h-3 w-3 rounded-full bg-[#FCEBD3] pointer-events-none z-9999'
             ></div>
         </div>
     )

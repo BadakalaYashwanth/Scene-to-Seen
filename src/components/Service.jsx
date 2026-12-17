@@ -35,15 +35,12 @@ const Service = () => {
             transition={{ duration: 0.8, ease: "easeOut" }}
             viewport={{ once: true }}
             id='services'
-            className='relative flex flex-col items-center gap-12 px-4 sm:px-12 lg:px-24 xl:px-40 py-24 text-gray-700 dark:text-white'
+            className='relative flex flex-col items-center gap-8 sm:gap-12 px-4 sm:px-12 lg:px-24 xl:px-40 py-14 sm:py-24 text-[#FCEBD3] overflow-hidden'
         >
-            {/* Background Decorative Image */}
-            <img src={assets.bgImage2} alt="" className='absolute -top-110 -left-70 -z-1 dark:hidden pointer-events-none' />
-
             <Heading title='How can we help' desc='We offer a comprehensive suite of services designed to elevate your brand and drive measurable growth.' />
 
             {/* Services Grid */}
-            <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 w-full mt-8'>
+            <div className='grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 sm:gap-8 w-full mt-4 sm:mt-8'>
                 {servicesData.map((service, index) => (
                     <motion.div
                         key={index}
