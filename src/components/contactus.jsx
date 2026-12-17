@@ -60,7 +60,7 @@ const ContactUs = () => {
                 >
                     <p className='mb-2 text-sm font-medium'>Your name</p>
                     <div className='flex items-center pl-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent'>
-                        <img src={assets.person_icon} alt="" className='w-4 dark:invert' />
+                        <img src={assets.person_icon} alt="" className='w-4' />
                         <input type="text" name="name" placeholder='Enter your name' required className='w-full p-3 text-sm bg-transparent outline-none text-[#FCEBD3] placeholder:text-[#FCEBD3]' />
                     </div>
                 </motion.div>
@@ -72,7 +72,7 @@ const ContactUs = () => {
                 >
                     <p className='mb-2 text-sm font-medium'>Email ID</p>
                     <div className='flex items-center pl-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent'>
-                        <img src={assets.email_icon} alt="" className='w-4 dark:invert' />
+                        <img src={assets.email_icon} alt="" className='w-4' />
                         <input type='email' name="email" placeholder='Enter your email' required className='w-full p-3 text-sm bg-transparent outline-none text-[#FCEBD3] placeholder:text-[#FCEBD3]' />
                     </div>
                 </motion.div>

@@ -1,6 +1,6 @@
 <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <polygon points="14,15 26,22 26,49 14,42" fill="#1D4ED8"/>
-  <polygon points="29,28 36,41 29,37" fill="#1D4ED8"/>
-  <polygon points="39,15 51,22 39,38 29,25" fill="#1D4ED8"/>
-  <polygon points="51,27 51,49 40,43" fill="#1D4ED8"/>
+  <polygon points="14,15 26,22 26,49 14,42" fill="#000000"/>
+  <polygon points="29,28 36,41 29,37" fill="#000000"/>
+  <polygon points="39,15 51,22 39,38 29,25" fill="#000000"/>
+  <polygon points="51,27 51,49 40,43" fill="#000000"/>
 </svg>
