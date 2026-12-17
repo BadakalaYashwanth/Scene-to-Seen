@@ -45,18 +45,8 @@ const App = () => {
     }, [])
 
 
-    //Theme Toggle
-    useEffect(() => {
-        if (theme === 'dark') {
-            document.documentElement.classList.add('dark')
-        } else {
-            document.documentElement.classList.remove('dark')
-        }
-        localStorage.setItem('theme', theme)
-    }, [theme])
-
     return (
-        <div className='min-h-screen bg-transparent transition-colors duration-300'>
+        <div className='min-h-screen bg-[#D10306] transition-colors duration-300'>
             <Toaster />
             <Navbar theme={theme} setTheme={setTheme} />
             <Hero />
