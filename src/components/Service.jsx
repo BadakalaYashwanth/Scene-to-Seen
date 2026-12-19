@@ -37,7 +37,17 @@ const Service = () => {
             id='services'
             className='relative flex flex-col items-center gap-8 sm:gap-12 px-4 sm:px-12 lg:px-24 xl:px-40 py-14 sm:py-24 text-[#FCEBD3] overflow-hidden'
         >
-            <Heading title='How can we help' desc='We offer a comprehensive suite of services designed to elevate your brand and drive measurable growth.' />
+            <div className='grid grid-cols-1 lg:grid-cols-2 items-center gap-8 w-full'>
+                <Heading title='How can we help' desc='We offer a comprehensive suite of services designed to elevate your brand and drive measurable growth.' />
+                <div className='w-full max-w-md mx-auto aspect-4/5 rounded-2xl overflow-hidden border border-[#FCEBD3]/30'>
+                    <img
+                        src={assets.showcase_strategy}
+                        alt='Scene to Seen — Strategy, Consistency, and Storytelling'
+                        loading='lazy'
+                        className='w-full h-full object-cover transition-transform duration-500 hover:scale-[1.02]'
+                    />
+                </div>
+            </div>
 
             {/* Services Grid */}
             <div className='grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 sm:gap-8 w-full mt-4 sm:mt-8'>

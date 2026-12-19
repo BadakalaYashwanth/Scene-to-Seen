@@ -6,27 +6,42 @@ const Hero = () => {
     return (
         <div
             id='home'
-            /*Center the Content and padding "Trusted by 10k+ people"*/
-            className='relative flex flex-col items-center gap-5 sm:gap-6 py-14 sm:py-20 px-4 sm:px-12 lg:px-24 xl:px-40 text-center w-full overflow-hidden text-[#FCEBD3]'
+            className='relative grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-12 py-14 sm:py-20 px-4 sm:px-12 lg:px-24 xl:px-40 w-full overflow-hidden text-[#FCEBD3]'
         >
-            <motion.h1
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.6 }}
-                viewport={{ once: true }}
-                className='text-3xl sm:text-5xl md:text-6xl xl:text-[84px] font-medium leading-tight xl:leading-[95px] max-w-5xl mb-2'>
-                <span className="pb-4 inline-block text-[#FCEBD3]">
-                    Turning imagination into <span className='text-black'>digital impact.</span>
-                </span>
-            </motion.h1>
+            <div className='flex flex-col items-center lg:items-start text-center lg:text-left gap-5 sm:gap-6'>
+                <motion.h1
+                    initial={{ opacity: 0, y: 40 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: 0.3 }}
+                    viewport={{ once: true }}
+                    className='text-3xl sm:text-5xl md:text-6xl xl:text-[72px] font-medium leading-tight xl:leading-[84px] max-w-2xl'>
+                    <span className="pb-2 inline-block text-[#FCEBD3]">
+                        Turning imagination into <span className='text-black'>digital impact.</span>
+                    </span>
+                </motion.h1>
 
-            <motion.p
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.8 }}
+                <motion.p
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: 0.5 }}
+                    viewport={{ once: true }}
+                    className='max-w-lg text-[#FCEBD3]'>Creating meaningful connections and turning big ideas into interactive digital experiences.</motion.p>
+            </div>
+
+            <motion.div
+                initial={{ opacity: 0, scale: 0.96 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.6, delay: 0.4 }}
                 viewport={{ once: true }}
-                className='max-w-lg text-center text-[#FCEBD3] mb-6'>Creating meaningful connections and turning big ideas into interactive digital experiences.</motion.p>
-        </div >
+                className='w-full max-w-md mx-auto lg:ml-auto aspect-4/5 rounded-2xl overflow-hidden border border-[#FCEBD3]/30'
+            >
+                <img
+                    src={assets.showcase_deliver}
+                    alt='Scene to Seen — Shoot, Edit, Deliver creative showcase'
+                    className='w-full h-full object-cover transition-transform duration-500 hover:scale-[1.02]'
+                />
+            </motion.div>
+        </div>
     )
 }
 

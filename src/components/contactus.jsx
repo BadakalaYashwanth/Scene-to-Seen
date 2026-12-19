@@ -51,7 +51,16 @@ const ContactUs = () => {
                 title="Reach out to us"
                 desc="Have a project in mind or just want to say hi? We'd love to hear from you."
             />
-            <form onSubmit={onSubmit} className='grid sm:grid-cols-2 gap-3 sm:gap-5 max-w-2xl w-full'>
+            <div className='grid grid-cols-1 lg:grid-cols-2 items-center gap-10 max-w-5xl w-full'>
+                <div className='w-full max-w-md mx-auto aspect-4/5 rounded-2xl overflow-hidden border border-[#FCEBD3]/30'>
+                    <img
+                        src={assets.showcase_research}
+                        alt='Scene to Seen — Your brand is ready for its digital mark'
+                        loading='lazy'
+                        className='w-full h-full object-cover transition-transform duration-500 hover:scale-[1.02]'
+                    />
+                </div>
+                <form onSubmit={onSubmit} className='grid sm:grid-cols-2 gap-3 sm:gap-5 w-full'>
                 <motion.div
                     initial={{ opacity: 0, x: -30 }}
                     whileInView={{ opacity: 1, x: 0 }}
@@ -106,6 +115,7 @@ const ContactUs = () => {
                 </motion.button>
                 {result && <p className='sm:col-span-2 text-sm text-[#FCEBD3]'>{result}</p>}
             </form>
+            </div>
         </motion.div>
     )
 }

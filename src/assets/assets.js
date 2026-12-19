@@ -14,6 +14,9 @@ import instagram_icon from './instagram_icon.svg'
 import linkedin_icon from './linkedin_icon.svg'
 import google_logo from './google_logo.svg'
 import menu_icon_dark from './menu_icon_dark.svg'
+import showcase_research from './showcase_research.jpg'
+import showcase_strategy from './showcase_strategy.jpg'
+import showcase_deliver from './showcase_deliver.jpg'
 
 
 export const company_logos = [
@@ -36,6 +39,9 @@ const assets = {
   instagram_icon,
   linkedin_icon,
   menu_icon_dark,
+  showcase_research,
+  showcase_strategy,
+  showcase_deliver,
 }
 
 export default assets
