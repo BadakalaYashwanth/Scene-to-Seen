@@ -22,8 +22,7 @@ html, body {
 }
 
 html, body, #root {
-    background: linear-gradient(120deg, #D10306 0%, #E58A78 100%);
-    background-attachment: fixed;
+    background-color: #A63421;
     color: #FCEBD3;
 }
 

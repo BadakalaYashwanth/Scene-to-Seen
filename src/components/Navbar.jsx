@@ -16,7 +16,7 @@ const Navbar = ({ theme, setTheme }) => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className='flex justify-between items-center px-4 sm:px-12 lg:px-24 xl:px-40 py-4 sticky top-0 z-20 backdrop-blur-xl font-medium bg-[#D10306] border-b border-[#FCEBD3]'>
+            className='flex justify-between items-center px-4 sm:px-12 lg:px-24 xl:px-40 py-4 sticky top-0 z-20 backdrop-blur-xl font-medium bg-[#A63421] border-b border-[#FCEBD3]'>
 
             {/* Scene to Seen Logo */}
             <img
@@ -30,7 +30,7 @@ const Navbar = ({ theme, setTheme }) => {
                 className={`text-[#FCEBD3] sm:text-sm
                 ${!sidebarOpen ? 'max-sm:w-0 overflow-hidden' : 'max-sm:w-64 max-sm:max-w-[80vw] max-sm:px-8'}
                 max-sm:fixed top-0 bottom-0 right-0 max-sm:min-h-screen max-sm:h-full
-                max-sm:flex-col max-sm:bg-[#D10306] max-sm:text-[#FCEBD3] max-sm:pt-20
+                max-sm:flex-col max-sm:bg-[#A63421] max-sm:text-[#FCEBD3] max-sm:pt-20
                 flex sm:items-center gap-5 transition-all`}
             >
 

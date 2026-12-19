@@ -46,7 +46,7 @@ const App = () => {
 
 
     return (
-        <div className='min-h-screen bg-[#D10306] transition-colors duration-300'>
+        <div className='min-h-screen bg-[#A63421] transition-colors duration-300'>
             <Toaster />
             <Navbar theme={theme} setTheme={setTheme} />
             <Hero />
